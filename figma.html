@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma Design</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* #banner-section */
+
+#banner-section{
+    display: flex;
+    height: 642px;
+    width: 100%;
+    background: #E554731A;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.text{
+    width: 2fr;
+    margin: 157px 0 100px 190px;
+}
+
+.text h1{
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.text p{
+    color: #27272799;
+    font-size: 14px;
+    line-height: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.text button{
+    height: 50px;
+    width: 147px;
+    border: none;
+    background: #E55473;
+    border-radius: 8px;
+    color: #ffff;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+figure{
+    width: 650px;
+}
+
+figure img{
+    width: 450px;
+    position: absolute;
+    bottom: 0;
+    left: 800px;
+}
+
+/* featured-section */
+
+#featured-section{
+    background: white;
+    width: 100%;
+    height: auto;
+}
+
+#featured-section .text{
+    text-align: center;
+    margin-top: 50px;
+    margin-right: 200px;
+}
+
+#featured-section .text h3{
+    font-size: 25px;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+#featured-section .text p{
+    margin-bottom: 15px;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.flowers__info{
+    margin: 0 190px 50px 160px;
+    width: 80%;
+    height: 340px;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 150px;
+    position: relative;
+}
+.flowers__info .flowers__details{
+    height: 100%;
+    width: 320px;
+    padding: 0 20px 20px 20px;
+    background: #A7216226;
+    text-align: center;
+    position: relative;
+    border-radius: 300px 300px 0 0;
+}
+
+.flowers__info .flowers__details img{
+    height: 250px;
+    width: 200px;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+}
+
+.flowers__details:nth-child(2){
+    background: #0597A026;
+}
+.flowers__details:nth-child(2) img{
+    top: 60px;
+}
+
+.flowers__details:last-child{
+    background: #477D1126;
+}
+
+#featured-section a{
+    position: absolute;
+    bottom: -40px;
+    left: 100px;
+    color: #272727;
+}
+
+#featured-section .delivery__info{
+    margin: 0 190px 50px 160px;
+    width: 74%;
+    height: 200px;
+    background: #2727270D;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-radius: 8px;
+}
+
+#featured-section .delivery__info .delivery_data{
+    margin-top: 60px;
+    text-align: center;
+}
+
+.delivery__info .delivery_data:first-child{
+    margin-left: 90px;
+}
+.delivery__info .delivery_data:last-child{
+    margin-right: 100px;
+}
+
+#featured-section .delivery__info .delivery_data img{
+    height: 50px;
+    width: 50px;
+}
+
+
+
+/* discount-section */
+
+#discount-section{
+    width: 100%;
+    height: 400px;
+    background: #E554730D;
+    text-align: center;
+}
+
+#discount-section .container{
+    display: flex;
+    gap: 90px;
+    margin-top: 50px;
+}
+
+#discount-section .container .text{
+    margin-top: 130px;
+    margin-left: 250px;
+}
+
+#discount-section .container h1{
+    font-size: 30px;
+}
+
+#discount-section .container span{
+    font-size: 30px;
+    color: #E55473;
+    margin-left: 10px;
+}
+
+#discount-section .container img{
+    height: 300px;
+    width: 200px;
+    margin: 70px;
+}
+
+
+/* social-section */
+
+#social-section{
+    background: white;
+    width: 100%;
+    position: relative;
+}
+
+.section_social{
+    width: 80%;
+    height: auto;
+}
+
+
+.section_social .text{
+    text-align: center;
+    margin-top: 50px;
+    margin-right: 100px;
+    width: 90%;
+    
+}
+
+.section_social .text h3{
+    font-size: 25px;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+.section_social .text p{
+    margin-bottom: 0;
+}
+
+.image_social{
+    margin: 0 190px 50px 160px;
+    width: 80%;
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    top: 150px;
+}
+
+.image_social img{
+    height: 250px;
+    width: 250px;
+}
+
+.deal_social{
+    width: 1032px;
+    height: 400px;
+    margin: 0 190px 50px 160px;
+    background-image: url(Rectangle\ 9.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    top: 450px;
+    border-radius: 8px;
+    position: absolute;
+}
+
+.deal_social .text{
+    text-align: center;
+    left: 170px;
+    top: -20px;
+    position: absolute;
+}
+.deal_social .text h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.deal_social .button_deal{
+    position: absolute;
+    top: 250px;
+    left: 200px;
+}
+.deal_social .button_deal input{
+    height: 50px;
+    width: 500px;
+    border-radius: 8px;
+    background: #FFFFFF;
+    border: none;
+    outline: none;
+    padding: 15px;
+    margin-right: 10px;
+}
+
+.deal_social .button_deal button{
+    height: 50px;
+    width: 100px;
+    border: none;
+    border-radius: 8px;
+    background: #E55473;
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+/* footer */
+
+footer{
+    height: 350px;
+    width: 100%;
+    background: #111010;
+    margin-top: 800px;
+    text-align: center;
+}
+
+footer .text{
+    padding-top: 80px;
+    margin-left: 10px;
+}
+
+footer .text h1{
+    font-size: 35px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+footer .text span{
+    color: #E55473;
+}
+
+footer .text p{
+    color: #FFFFFFE5;
+    margin-bottom: 30px;
+}
+
+footer .text .gray{
+    color: #666666;
+}
+        
+    </style>
+</head>
+<body>
+    <section>
+        <div id="banner-scaner">
+            <div id="h1">
+                <h1>Let's make <br> beautiful flowers a <br> part of your life.</h1>
+            </div>
+            <div id="p">
+                <p>It is a long established fact that a reader will be distracted by the readable <br> content of a page when looking at its layout. The point of using Lorem Ipsum is <br> that it has a more-or-less normal distribution of letters.</p>
+            </div>
+        
+            <button>
+                <a href="">Shop now</a></button>
+        </div>
+         <div id="img">
+                <img src="pngwing 10.png" alt="">
+            </div>
+    </section>
+</body>
+</html>
